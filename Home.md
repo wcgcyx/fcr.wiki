@@ -24,3 +24,9 @@ If you are interested in building an application on top of FCR network, visit [h
 
 ## Currency
 You will see the term `currencyID` appears in lot of places in FCR because FCR is designed to support multiple currency. However, FCR network currently runs only on [filecoin calibration network](https://docs.filecoin.io/networks/overview/) with the currency ID be 1.
+
+## Support
+Feel free to open an issue [here](https://github.com/wcgcyx/fcr/issues). Otherwise if you have questions or wish to discuss, you can join the [discord channel](https://discord.gg/GgK9eqrNtG).
+
+## How does FCR work?
+If you are interested in how exactly does FCR work, feel free to check the protocol [here](Protocol).
