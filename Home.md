@@ -1,13 +1,26 @@
-Welcome to the fcr wiki!
+# Welcome to the FCR wiki!
 
-List of bootnodes:
-```
-/ip4/3.26.45.189/tcp/19955/p2p/12D3KooWPRLgmjEo2HyszeBtD9mSXXNufdrY8ov7nT4gv4xTeiGg
-/ip4/18.191.248.238/tcp/19955/p2p/12D3KooWDhvozanRbPGNtDwEKwF8AjaoA5QBANXpoHKYKcakKy3y
-/ip4/44.232.152.180/tcp/19955/p2p/12D3KooWPmtg4DEBHxZVQCfQpHjdFW9WYmNHxxWDDkALWeuHF24r
-/ip4/13.40.158.7/tcp/19955/p2p/12D3KooWPtpBDYScSXVrgRJiUF8pqRrKPQfJCdTD3TSPR7kNCpnh
-/ip4/35.180.16.92/tcp/19955/p2p/12D3KooWChCEhkvqznJppcXJL7z7tfhMFzTwjvuBfkYYc8XkiLY9
-/ip4/13.215.50.10/tcp/19955/p2p/12D3KooWLhZs5XuvkUjjQkqnERtvecJXcY5gzs3cdzvmaLyksCTo
-/ip4/35.77.22.222/tcp/19955/p2p/12D3KooWJjzX2Qr9kD37R15sjUqgHMbdq5M9c4sy3kHmdhGdMVdW
-/ip4/18.163.187.36/tcp/19955/p2p/12D3KooWRt9TySce1bVL7Q89u2rsyhYRUtafWqXLxVtkDw99BnNG
-```
+## What is FCR?
+FCR is a client to participate in an FCR network that can be viewed as a form of the filecoin secondary retrieval market. If you are not familiar with the concept of retrieval market, visit [here](https://retrieval.market/). 
+
+There are three fundemental roles in an FCR network:
+
+1. Retrieval provider: Node that provides content to the network for paid retrieval.
+
+2. Payment provider: Node that provides proxy payment to a given recipient for surcharge.
+
+3. Retreival client: Node that retrieves a content from a retrieval provider with direct payment or indirect payment through payment providers.
+
+Each FCR node can be one or a mixed of multiple of these roles.
+
+## Install and Run
+Currently, you can only install FCR by building from source. To install and run FCR, check [here](./Installation.md).
+
+## Node operation
+To learn how to operate a FCR node, check [here](./Operation.md) for instructions on how to operate an FCR node and [here](./CLI.md) for documentation on CLI.
+
+## Build application on top of FCR network
+If you are interested in building an application on top of FCR network, visit [here](./Application.md).
+
+## Currency
+You will see the term `currencyID` appears in lot of places in FCR because FCR is designed to support multiple currency. However, FCR network currently runs only on [filecoin calibration network](https://docs.filecoin.io/networks/overview/) with the currency ID be 1.
