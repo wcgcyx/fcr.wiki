@@ -14,13 +14,13 @@ There are three fundemental roles in an FCR network:
 Each FCR node can be one or a mixed of multiple of these roles.
 
 ## Install and Run
-Currently, you can only install FCR by building from source. To install and run FCR, check [here](./Installation.md).
+Currently, you can only install FCR by building from source. To install and run FCR, check [here](Installation).
 
 ## Node operation
-To learn how to operate a FCR node, check [here](./Operation.md) for instructions on how to operate an FCR node and [here](./CLI.md) for documentation on CLI.
+To learn how to operate a FCR node, check [here](Operation) for instructions on how to operate an FCR node and [here](CLI) for documentation on CLI.
 
 ## Build application on top of FCR network
-If you are interested in building an application on top of FCR network, visit [here](./Application.md).
+If you are interested in building an application on top of FCR network, visit [here](Application).
 
 ## Currency
 You will see the term `currencyID` appears in lot of places in FCR because FCR is designed to support multiple currency. However, FCR network currently runs only on [filecoin calibration network](https://docs.filecoin.io/networks/overview/) with the currency ID be 1.

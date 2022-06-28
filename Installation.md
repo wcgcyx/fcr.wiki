@@ -32,7 +32,7 @@ mkdir ~/.fcr/
 mv ./config/config.yaml ~/.fcr/
 ```
 
-If you wish to use local lotus node to access the network, set `TRANSACTOR_FILECOIN_AP` to be the local lotus API address (by default `http://localhost:1234/rpc/v0`) and set `TRANSACTOR_FILECOIN_AUTH_TOKEN` to be the API token. If you wish to understand the configuration file, visit [here](./Configuration.md).
+If you wish to use local lotus node to access the network, set `TRANSACTOR_FILECOIN_AP` to be the local lotus API address (by default `http://localhost:1234/rpc/v0`) and set `TRANSACTOR_FILECOIN_AUTH_TOKEN` to be the API token. If you wish to understand the configuration file, visit [here](Configuration).
 
 2. Run daemon.
 ```
@@ -52,11 +52,11 @@ You can then obtain some testing FIL from the faucet [here](https://faucet.calib
 
 4. Bootstrapping
 
-To connect the network, you need to do a bootstrapping. You can find a list of available peers [here](./Bootnodes.md).
+To connect the network, you need to do a bootstrapping. You can find a list of available peers [here](Bootnodes).
 ```
 fcr system connect ${peer addr}
 ```
 5. Now you should have joined the FCR network.
 
 ## FCR Operation
-To learn how to operate FCR node, visit [here](./Operation.md).
+To learn how to operate FCR node, visit [here](Operation).
