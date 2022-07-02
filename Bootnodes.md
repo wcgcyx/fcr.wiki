@@ -16,6 +16,6 @@ You can do a bootstrapping of any peer by:
 fcr system connect ${peer addr}
 ```
 
-## Deploy bootstrap node
+# Deploy bootstrap node
 
 If you are thinking of deploying your own bootstrap node, please contact me by [email](mailto:wcgcyx@gmail.com) or [discord](https://discord.gg/GgK9eqrNtG).
