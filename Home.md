@@ -20,7 +20,21 @@ Currently, you can only install FCR by building from source. To install and run 
 To learn how to operate a FCR node, check [operation section](Operation) for instructions on how to operate an FCR node with different roles and [here](CLI) for documentation on CLI.
 
 ## Build application on top of FCR network
-If you are interested in building an application on top of FCR network, visit [application section](Application).
+If you are interested in building an application on top of FCR network. A good example is a dencentralised video sharing platorm. A demo of such system can be viewed [here](https://www.youtube.com/watch?v=WcRMIb0jvqs&t=392s) and the source code of this example can be found [here](https://github.com/wcgcyx/fcr-simple-example).
+
+Traditionally, it is expensive to host your own video sharing platform as:
+
+1. You need to have a large amount of storage to store videos uploaded by the users.
+
+2. You need to have a large network bandwidth to serve the videos to the users.
+
+However, using FCR, it is possible that:
+
+1. Creators upload videos to retrieval providers.
+
+2. You only need to serve video IDs to the user.
+
+3. User will be able to stream videos using FCR as the retrieval client.
 
 ## Currency
 You will see the term `currencyID` appears in lot of places in FCR because FCR is designed to support multiple currency. 
