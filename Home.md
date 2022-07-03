@@ -50,4 +50,4 @@ However, FCR currently only supports SECP256K1 with the key type to be 1.
 Feel free to [open an issue](https://github.com/wcgcyx/fcr/issues). Otherwise if you have questions or wish to discuss, you can join the [discord channel](https://discord.gg/GgK9eqrNtG).
 
 ## How does FCR work?
-If you are interested in how exactly does FCR work, feel free to check the [protocol section](Protocol).
+If you are interested in how exactly does FCR work, feel free to check the [protocol section](Protocol) for a walkthrough.
