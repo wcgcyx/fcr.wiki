@@ -26,7 +26,7 @@ For example, to set the minimum settlement time for everyone with a default 336 
 fcr paynet policy settle set 1 default 336h
 ```
 
-Check [here](./CLI.md#paynet-policy) for more policy related functions.
+Check [here](CLI.md#paynet-policy) for more policy related functions.
 
 2. Import & Serve pieces
 
@@ -101,7 +101,7 @@ For example, to set a reservation policy for everyone to at most use 10,000,000 
 fcr paynet policy reserve set 1 default 10000000
 ```
 
-Check [here](./CLI.md#paynet-policy) for more policy related functions.
+Check [here](CLI.md#paynet-policy) for more policy related functions.
 
 2. Create payment channels to popular retrieval providers
 
