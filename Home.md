@@ -46,6 +46,9 @@ You will also see the term `key type` or `sig type` or `address type` appears in
 
 However, FCR currently only supports SECP256K1 with the key type to be 1.
 
+## Game theory analysis
+I did a game theory analysis on the payment channel and figured a few potential improvements we can make to the existing payment channel. If you are interested, check [here](PaymentChannel).
+
 ## Support
 Feel free to [open an issue](https://github.com/wcgcyx/fcr/issues). Otherwise if you have questions or wish to discuss, you can join the [discord channel](https://discord.gg/GgK9eqrNtG).
 
