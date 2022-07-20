@@ -6,11 +6,11 @@ Currently, you can only install FCR by building from source.
 1. You will need to have Go (version 1.17.9 or later) installed. To obtain Go, visit [here](https://go.dev/doc/install).
 2. You will also need to have `make`, `gcc` and `git` installed if not already.
 ### Instructions
-1. Clone the repository and checkout to one of the releases [here](https://github.com/wcgcyx/fcr/releases). The following example uses release [v0.1.1](https://github.com/wcgcyx/fcr/releases/tag/v0.1.1).
+1. Clone the repository and checkout to one of the releases [here](https://github.com/wcgcyx/fcr/releases). The following example uses release [v0.1.2](https://github.com/wcgcyx/fcr/releases/tag/v0.1.2).
 ```
 git clone https://github.com/wcgcyx/fcr.git
 cd fcr/
-git checkout v0.1.1
+git checkout v0.1.2
 ```
 2. Build and install the binary.
 ```

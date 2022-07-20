@@ -197,6 +197,22 @@ Usage:
 fcr cidnet serving stpo [cid, currency id]
 ```
 
+### CIDNet serving set-miner-proof
+This command is used to set linked miner.
+
+Usage:
+```
+fcr cidnet serving set-miner-proof [currency id, miner key type, miner address, base64 proof]
+```
+
+### CIDNet serving get-miner-proof
+This command is used to get the current linked miner and the proof.
+
+Usage:
+```
+fcr cidnet serving get-miner-proof [currency id]
+```
+
 ## PayNet
 This command lists all Payment Network related functions.
 
